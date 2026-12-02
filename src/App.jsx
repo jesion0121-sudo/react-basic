@@ -1,13 +1,11 @@
 import React from 'react'
-import Counter from './components/Counter'
-import TodoList from './components/TodoList'
+import MyComponent from './components/MyComponent'
 
 function App() {
   return (
-    <div>
-      <TodoList />
-      <Counter />
-    </div>
+    <main>
+      <MyComponent />
+    </main>
   )
 }
 
